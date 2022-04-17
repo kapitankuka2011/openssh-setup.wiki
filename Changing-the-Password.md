@@ -1,0 +1,1 @@
+To change the password you just need to enter `passwd` command but if you don't remember it then you need to reinstall everything
